@@ -11,7 +11,7 @@
         android:id="@+id/imageView3"
         android:layout_width="120dp"
         android:layout_height="110dp"
-        android:src="@mipmap/ic_launcher"
+        android:src="@drawable/amazon"
         android:scaleType="fitCenter"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
